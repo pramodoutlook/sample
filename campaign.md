@@ -1,4 +1,3 @@
-```
 # 📊 Project Outline: Mutual Funds Product Launch Initiative
 
 ---
@@ -22,12 +21,12 @@
 
 ## 🟠 2. Major Project Phases
 
-1. **Research & Planning**
-2. **Product Development & Compliance**
-3. **Marketing & Go-to-Market Strategy**
-4. **Sales & Distribution Readiness**
-5. **Launch Execution**
-6. **Post-Launch Monitoring & Optimization**
+1. Research & Planning  
+2. Product Development & Compliance  
+3. Marketing & Go-to-Market Strategy  
+4. Sales & Distribution Readiness  
+5. Launch Execution  
+6. Post-Launch Monitoring & Optimization  
 
 ---
 
@@ -90,16 +89,31 @@
 
 ## 🟣 5. Roles & Responsibilities
 
-| **Team/Role**              | **Key Responsibilities** |
-|---------------------------|--------------------------|
-| **Product Management**     | Fund design, strategy, and positioning |
-| **Compliance & Legal**     | Regulatory approvals, documentation |
-| **Marketing Team**         | Campaign planning, branding, promotions |
-| **Sales Team**             | Client acquisition, distributor engagement |
-| **IT & Digital Team**      | Platform setup, website, onboarding systems |
-| **Customer Support**       | Query handling, onboarding assistance |
-| **Finance Team**           | Pricing, projections, reporting |
-| **Project Manager**        | Overall coordination, timelines, risk management |
+### **Teams & Responsibilities**
+
+- **Product Management**  
+  Fund design, strategy, and positioning  
+
+- **Compliance & Legal**  
+  Regulatory approvals, documentation  
+
+- **Marketing Team**  
+  Campaign planning, branding, promotions  
+
+- **Sales Team**  
+  Client acquisition, distributor engagement  
+
+- **IT & Digital Team**  
+  Platform setup, website, onboarding systems  
+
+- **Customer Support**  
+  Query handling, onboarding assistance  
+
+- **Finance Team**  
+  Pricing, projections, reporting  
+
+- **Project Manager**  
+  Overall coordination, timelines, risk management  
 
 ---
 
@@ -112,5 +126,4 @@
 
 ---
 
-✅ This outline can be directly expanded into a **detailed project plan, Gantt chart, or execution roadmap** based on timelines and resource allocation.
-```
+✅ *This document can be easily extended into a detailed project plan, Gantt chart, or execution roadmap.*
